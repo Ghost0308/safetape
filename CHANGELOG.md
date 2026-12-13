@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Tested on Python 3.15 as well
+
 ## 0.1.1
 
 - README links point at GitHub, so they work on the PyPI page too
